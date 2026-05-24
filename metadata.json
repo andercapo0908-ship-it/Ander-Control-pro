@@ -1,0 +1,6 @@
+{
+  "name": "Ander Control pro",
+  "description": "Premium personal planner integrated with advanced Gemini AI to help organize agenda, track expenses, achieve goals, and view customized smart insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
